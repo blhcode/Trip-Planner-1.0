@@ -12,6 +12,10 @@ A **free** holiday planning tool — no AI API keys, no paid travel APIs. It sea
 
 ## Quick start
 
+Website: triplanner.neocities.org
+
+Code to run website as a server:
+
 No sudo. No API keys.
 
 ```bash
